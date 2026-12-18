@@ -1,0 +1,23 @@
+{
+ "fichier": "Lave-vaisselle - éco ou rapide.mp4",
+ "duree_s": 69.7,
+ "taille_mo": 21.6,
+ "resolution": "1080x1920",
+ "lufs": -14.1,
+ "crete_db": -0.8,
+ "silence_debut_s": 0.0,
+ "silences_longs": [],
+ "ecrans_noirs": [],
+ "images_figees": [],
+ "changements_image": 22,
+ "secondes_par_changement": 3.2,
+ "plus_long_sans_changement_s": 6.7,
+ "mouvement_1re_seconde": 0.61,
+ "problemes": [
+  "rythme lent : 1 changement toutes les 3.2 s (viser ≤ 2-3 s)",
+  "6.7 s sans changement visuel",
+  "1re seconde trop statique"
+ ],
+ "verdict": "À CORRIGER",
+ "tiktok_remunerable": true
+}

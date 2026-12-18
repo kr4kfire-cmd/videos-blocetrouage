@@ -1,0 +1,23 @@
+{
+ "fichier": "Où part l'eau de ton évier.mp4",
+ "duree_s": 64.8,
+ "taille_mo": 21.0,
+ "resolution": "1080x1920",
+ "lufs": -14.1,
+ "crete_db": 0.6,
+ "silence_debut_s": 0.0,
+ "silences_longs": [],
+ "ecrans_noirs": [],
+ "images_figees": [],
+ "changements_image": 17,
+ "secondes_par_changement": 3.8,
+ "plus_long_sans_changement_s": 10.4,
+ "mouvement_1re_seconde": 1.03,
+ "problemes": [
+  "crête audio trop haute",
+  "rythme lent : 1 changement toutes les 3.8 s (viser ≤ 2-3 s)",
+  "10.4 s sans changement visuel"
+ ],
+ "verdict": "À CORRIGER",
+ "tiktok_remunerable": true
+}

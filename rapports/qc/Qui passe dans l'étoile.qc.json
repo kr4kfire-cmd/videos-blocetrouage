@@ -1,0 +1,21 @@
+{
+ "fichier": "Qui passe dans l'étoile.mp4",
+ "duree_s": 14.6,
+ "taille_mo": 13.7,
+ "resolution": "1080x1920",
+ "lufs": -14.2,
+ "crete_db": -1.3,
+ "silence_debut_s": 0.0,
+ "silences_longs": [],
+ "ecrans_noirs": [],
+ "images_figees": [],
+ "changements_image": 5,
+ "secondes_par_changement": 2.9,
+ "plus_long_sans_changement_s": 4.5,
+ "mouvement_1re_seconde": 0.28,
+ "problemes": [
+  "1re seconde trop statique"
+ ],
+ "verdict": "À CORRIGER",
+ "tiktok_remunerable": false
+}
