@@ -1,0 +1,19 @@
+{
+ "fichier": "final_strepy.mp4",
+ "duree_s": 62.9,
+ "taille_mo": 23.6,
+ "resolution": "1080x1920",
+ "lufs": -14.0,
+ "crete_db": -1.3,
+ "silence_debut_s": 0.0,
+ "silences_longs": [],
+ "ecrans_noirs": [],
+ "images_figees": [],
+ "changements_image": 25,
+ "secondes_par_changement": 2.5,
+ "plus_long_sans_changement_s": 5.8,
+ "mouvement_1re_seconde": 3.2,
+ "problemes": [],
+ "verdict": "OK",
+ "tiktok_remunerable": true
+}
