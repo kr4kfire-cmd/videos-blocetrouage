@@ -1,0 +1,3 @@
+# 100 dos-d'âne réaliste (26/12/2026)
+pip install bpy ; npm i cannon-es (dans ~/rend). VEHF=./veh2.js node sim.mjs → sim_*.json ; python3 scene.py plan (timeline.json) ; PCT=85 python3 scene.py range 0-800 puis 800-1571 (≈6,5 s/image, ≈2 h 50 au total, 612x1088, 8 éch.) ; python3 scene.py still 2.0,12 pour tester ; python3 audio2.py + mix (acompressor/volume 25.5dB/alimiter .62) ; python3 comp.py raw.mp4 (agrandit en 1080x1920 + textes) ; x264 2 passes 2700k = 23,5 Mo.
+cars.py = voitures génériques par silhouette (loft superellipse + vitres/montants par règles de faces, passages de roue par booléen, plaques inventées).
