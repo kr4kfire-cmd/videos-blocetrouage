@@ -1,7 +1,7 @@
 # 100 dos-d'âne : quelle voiture va tenir ? (vraies marques)
 Demande de christophe le 27/12 : de vraies voitures de marque. Rendu réaliste Blender/Cycles, simulation physique en code, mention à l'écran « Simulation 3D · ne reflète pas la solidité réelle ».
 - Ordre et résultats (scénario de simulation, pas un test réel) : Peugeot 2008 24, Volkswagen Passat 44, Peugeot 5008 60, Dacia Duster 79, Toyota C-HR 97, Land Rover Defender 100/100.
-- 65,4 s · 1080x1920 · < 25 Mo · -14,4 LUFS
+- 65,4 s · 1080x1920 · < 25 Mo · -14,1 LUFS
 
 ## YouTube Shorts
 Titre : 100 dos-d'âne : quelle voiture va tenir jusqu'au bout ? 🚗
